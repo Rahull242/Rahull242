@@ -1,0 +1,40 @@
+{
+  "name": "indiastocks",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "dependencies": {
+    "@prisma/client": "^6.13.0",
+    "axios": "^1.11.0",
+    "axios-cookiejar-support": "^6.0.4",
+    "date-fns": "^4.1.0",
+    "next": "^14.2.31",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "swr": "^2.3.4",
+    "tough-cookie": "^5.1.2",
+    "zod": "^4.0.15"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.9",
+    "@types/react": "19.1.9",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "^14.2.31",
+    "postcss": "^8.5.6",
+    "prisma": "^6.13.0",
+    "tailwindcss": "^3.4.10",
+    "typescript": "^5.6.3"
+  }
+}
